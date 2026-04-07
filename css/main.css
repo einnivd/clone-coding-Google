@@ -23,7 +23,7 @@ nav {
   align-items: center;
   gap: 20px;
   font-size: 13px;
-  background-color: thistle;
+  /* background-color: thistle; */
 }
 nav > a:hover {
   text-decoration: underline;
@@ -41,70 +41,216 @@ nav > a:hover {
   opacity: 0.5;
   transition: all 0.5;
 }
-.navIcon-A:hover{
-    opacity: 1;
+.navIcon-A:hover {
+  opacity: 1;
 }
-.navIcon-A::after{
-    content: "";
-    position: absolute;
-    top: -5px;
-    left: -5px;
-    display: block;
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    opacity: 0;
-    transition: all 0.5;
-    background-color: rgba(0, 0, 0, 0.2);
+.navIcon-A::after {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  display: block;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  opacity: 0;
+  transition: all 0.5;
+  background-color: rgba(0, 0, 0, 0.2);
 }
-.navIcon-A:hover::after{
-    opacity: 1; 
+.navIcon-A:hover::after {
+  opacity: 1;
 }
-.navIcon-A::before{
-    content: attr(aria-label);
-    position: absolute;
-    top: 36px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 12px;
-    padding: 5px 10px;
-    border-radius: 5px;
-    /* white-space: nowrap; 글자 줄바꿈 방지 */
-    white-space: nowrap;
-    background-color: rgba(0, 0, 0, 0.8);
-    visibility: hidden;
-    opacity: 0;
-    transition: all 1s;
-    color: #fff;
+.navIcon-A::before {
+  content: attr(aria-label);
+  position: absolute;
+  top: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  /* white-space: nowrap; 글자 줄바꿈 방지 */
+  white-space: nowrap;
+  background-color: rgba(0, 0, 0, 0.8);
+  visibility: hidden;
+  opacity: 0;
+  transition: all 1s;
+  color: #fff;
 }
-.navIcon-A:hover::before{
-    visibility: visible;
-    opacity: 1;
+.navIcon-A:hover::before {
+  visibility: visible;
+  opacity: 1;
 }
 .navIcon-A svg {
   width: 100%;
 }
 /* 로그인 */
-#login{
-    padding: 3px 12px;
-    color: #fff;
-    border: 0;
-    border-radius: 5px;
-    cursor: pointer;
-    background-color: #4484f3;
+#login {
+  padding: 3px 12px;
+  color: #fff;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #4484f3;
 }
 /* main */
-.main-wrap{
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding-top: 171px;
+.main-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 171px;
 }
-.g-logo{
-    /* mask-image : 이미지는 안 보이고 모양만 남고 색으로 채워지는 코드 */
-    mask-image: url(../images/google_logo.svg);
-    width: 272px;
-    height: 92px;
-    background-color: #ff5072;
+/* 로고 */
+.g-logo {
+  /* mask-image : 이미지는 안 보이고 모양만 남고 색으로 채워지는 코드 */
+  mask-image: url(../images/google_logo.svg);
+  width: 272px;
+  height: 92px;
+  margin-bottom: 38px;
+  background-color: #ff5072;
+}
+/* 검색 입력창 */
+.search_bar {
+  width: 90%;
+  max-width: 746px;
+  min-width: 337px;
+  padding: 10px 25px;
+  display: flex;
+  justify-content: space-between;
+  box-shadow: rgba(32, 33, 36, 0.28) 0px 1px 6px 0px;
+  border-radius: 100px;
+  align-items: center;
+  /* background-color: skyblue; */
+}
+.left {
+  width: 70%;
+  display: flex;
+  align-items: center;
+  gap: 2%;
+  /* background-color: purple; */
+}
+.left input {
+  /* all: unset; */
+  border: none;
+  outline: none;
+  width: 100%;
+  padding: 5px;
+  /* 줄바꿈X 한 줄로O */
+  white-space: nowrap;
+  /* 넘치면 숨김 */
+  overflow: hidden;
+  /* 넘친 부분을 ... 표시 */
+  text-overflow: ellipsis;
+  background-color: #cfe6b5;
+}
+.right {
+  width: 30%;
+  min-width: 190px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5%;
+  /* background-color: sandybrown; */
+}
+.right a {
+  width: 24px;
+  /* margin-top: 3px; */
+}
+.right a img {
+  width: 100%;
+  filter: brightness(0);
+  display: block;
+}
+.ai-btn {
+  all: unset;
+  width: 93px;
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  border-radius: 50px;
+  padding: 4px 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  border: 3px solid transparent;
+  cursor: pointer;
+  background-color: #f3f5f6;
+}
+.ai-btn:hover {
+  animation: aiBorder 3s linear infinite;
+  background:
+   /* padding-box 색깔 */
+    linear-gradient(#fff, #fff) padding-box,
+    /* border-box 색깔 */
+    linear-gradient(120deg, #ff6ec4, #7873f5, #4facfe, #43e97b, #ff6ec4)
+      border-box;
+  background-size: 400% 100%;
+}
+@keyframes aiBorder {
+  to {
+    background-position: 400% 0;
+  }
+}
+.ai-btn img {
+  display: block;
+  width: 24px;
+  filter: brightness(0);
+}
+@media (max-width: 670px) {
+  .left input {
+    /* 너비 반드시 설정 !!! */
+    max-width: 200px;
+    /* 줄바꿈X 한 줄로O */
+    white-space: nowrap;
+    /* 넘치면 숨김 */
+    overflow: hidden;
+    /* 넘친 부분을 ... 표시 */
+    text-overflow: ellipsis;
+  }
+}
+/* 바로가기 */
+.search-plus {
+  width: 100%;
+  max-width: 1000px;
+  min-width: 250px;
+  /* background-color: #4facfe; */
+}
+.search-plus ul {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.roundbox {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #ddd;
+}
+.roundbox img {
+  position: absolute;
+  width: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+#naver {
+  width: 50%;
+}
+#instagram {
+  width: 60%;
+}
+#notion, #pinter, #github {
+  width: 120%;
+}
+#figma {
+  width: 70%;
+}
+#chatgpt {
+  width: 200%;
+}
+.search-plus a{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
 }
