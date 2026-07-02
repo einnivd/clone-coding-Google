@@ -1,20 +1,54 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.container{
-    position: relative;
-    margin: 150px auto;
-    width: 300px;
-    height: 400px;
-    padding: 100px;
-    background: url(../images/notice.jpg) no-repeat center;
+body{
+    background-color: #ccc;
 }
-.container span{
-    position: absolute;
-    right: 15px;
-    top: -8px;
-    cursor: pointer;
-    font-weight: bold;
+.container {
+  position: relative;
+  margin: 100px auto;
+  width: 440px;
+  height: 475px;
+
+  background: url("../images/notice.png") no-repeat center;
+  background-size: contain;
+}
+
+.notice {
+  font-family: "Nanum Pen Script", cursive;
+  position: absolute;
+  top: 90px;
+  left: 60px;
+  width: 320px;
+  color: #444;
+}
+
+.notice h2 {
+  margin: 28px ;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.notice p {
+  margin: 14px 24px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.container span {
+  position: absolute;
+  top: 28px;
+  right: 35px;
+
+  font-size: 22px;
+  color: #666;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.container span:hover {
+  color: #000;
 }
